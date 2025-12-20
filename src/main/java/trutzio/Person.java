@@ -8,7 +8,7 @@ import lombok.Data;
 
 @Entity
 @Data
-class Person {
+public class Person {
 
     @Id
     @GeneratedValue(strategy = GenerationType.SEQUENCE)
