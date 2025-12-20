@@ -1,7 +1,7 @@
 package trutzio;
 
-import module spring.boot;
-import module spring.boot.autoconfigure;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
 public class TestApplication  {

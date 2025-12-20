@@ -27,7 +27,7 @@ public class PersonRepositoryIntegrationTest {
     void testPostgresConnection(@Autowired PersonRepository personRepository) {
         // TestTransaction.flagForCommit();
         Person person = new Person();
-        person.name = "John Doe";
+        person.setName("John Doe");
         personRepository.save(person);
         long count = personRepository.count();
         assert (count == 1);
@@ -37,7 +37,7 @@ public class PersonRepositoryIntegrationTest {
     @Test
     void testTransactionalIsolationBetweenTests(@Autowired PersonRepository personRepository) {
         Person person = new Person();
-        person.name = "John Doe";
+        person.setName("John Doe");
         personRepository.save(person);
         long count = personRepository.count();
         assert (count == 1);
