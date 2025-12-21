@@ -18,7 +18,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 @Testcontainers
 @SpringBootTest
 @Slf4j
-public class PersonServiceIntegrationTest {
+public class PersonServiceIT {
 
     @Container
     @ServiceConnection
